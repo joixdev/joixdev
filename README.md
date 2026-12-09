@@ -26,7 +26,7 @@
 - 🎮 Interested in Game Cheat Development.
 - 🛡️ Exploring Vulnerability Research.
 - 🔎 Finding, analyzing and understanding software vulnerabilities.
-- 💻 Building tools and experimenting with code.
+- 💻 Building tools, experimenting with code and exploring how software works under the hood.
 
 ## 🔹 Interests
 
@@ -44,24 +44,28 @@
   <img src="https://skillicons.dev/icons?i=python,cpp,rust,powershell,windows,git,github,vscode&theme=dark" />
 </p>
 
-## 🔹 GitHub Statistics
+## 🔹 Currently Exploring
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=050B18&title_color=00BFFF&icon_color=007BFF&text_color=FFFFFF&include_all_commits=true" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&bg_color=050B18&title_color=00BFFF&text_color=FFFFFF" />
+  <img src="https://img.shields.io/badge/REVERSE_ENGINEERING-0055AA?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MALWARE_ANALYSIS-007BFF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RUST_DEVELOPMENT-00AEEF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SYSTEM_PROGRAMMING-003B73?style=for-the-badge" />
 </p>
-
-## 🔹 GitHub Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=050B18&color=00BFFF&line=007BFF&point=FFFFFF&area=true&hide_border=true&custom_title=JOIX%20ACTIVITY" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=500&lines=Learning+Something+New+Every+Day;Building+My+Own+Tools;Exploring+Cybersecurity;Understanding+Software+Under+The+Hood" />
 </p>
 
-## 🔹 GitHub Trophies
+## 🔹 Development Goals
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=6" width="100%" />
-</p>
+- 🛡️ Build my own security tools.
+- 🔬 Learn malware analysis.
+- 🧬 Explore reverse engineering.
+- ⚙️ Improve Rust and C++ skills.
+- 💻 Develop useful software.
+- 🔎 Learn vulnerability research.
+- 🚀 Build something unique.
 
 ## 🔹 My Philosophy
 
